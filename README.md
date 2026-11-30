@@ -82,45 +82,12 @@ Most of my recent projects started with something I wanted to fix or make easier
   </picture>
 </p>
 
-<h3 align="center">Featured project &middot; Smart Metadata Matcher</h3>
-
-<p align="center">
-  <a href="https://github.com/HyunCafe/SmartMetadataMatcher-Public"><img src="https://img.shields.io/badge/Playnite-C%23%20%2F%20WPF-0079FA?style=for-the-badge&amp;labelColor=0B1120" alt="Playnite, C sharp and WPF" /></a>
-  <img src="https://img.shields.io/badge/Development-v0.5.115-2100FA?style=for-the-badge&amp;labelColor=0B1120" alt="Private development build v0.5.115" />
-  <a href="https://github.com/HyunCafe/SmartMetadataMatcher-Public/releases/tag/v0.5.17-beta.1"><img src="https://img.shields.io/badge/Public%20beta-v0.5.17-0079FA?style=for-the-badge&amp;labelColor=0B1120" alt="Public beta v0.5.17-beta.1" /></a>
-</p>
-
-This started with a problem in my own Playnite library: incomplete metadata, awkward ROM titles and games that are difficult to identify correctly. It has grown into an experiment in building a more intelligent, reviewable library-enrichment workflow with AI as my development partner.
-
-<p align="center">
-  <a href="https://github.com/HyunCafe/SmartMetadataMatcher-Public#development-showcase"><img src="https://raw.githubusercontent.com/HyunCafe/SmartMetadataMatcher-Public/main/Docs/readme/design-v05111-game-details.png" width="100%" alt="Multi-game metadata comparison design preview with sample data: release dates, genres, developers, publishers and series across game rows" /></a><br />
-  <sub>Multi-game comparison design preview (v0.5.111, sample data). The grid is implemented in the newer private development build.</sub>
-</p>
-
-| Intelligent matching | Practical workflow | Safety and validation |
-| --- | --- | --- |
-| Title, platform, release and store evidence; ranked candidates and explicit exceptions. | Selected or all-visible scans, optional review-first mode, inline match choices and batch review. | Missing-field imports, explicit approvals, journaled history and conditional undo/recovery design. |
-
-<p align="center">
-  <a href="https://raw.githubusercontent.com/HyunCafe/SmartMetadataMatcher-Public/main/Docs/readme/development-v05115-scan.png"><img src="https://raw.githubusercontent.com/HyunCafe/SmartMetadataMatcher-Public/main/Docs/readme/development-v05115-scan.png" width="49%" alt="Native v0.5.115 selected-game scan in Playnite" /></a>
-  <a href="https://raw.githubusercontent.com/HyunCafe/SmartMetadataMatcher-Public/main/Docs/readme/development-v05113-matches.png"><img src="https://raw.githubusercontent.com/HyunCafe/SmartMetadataMatcher-Public/main/Docs/readme/development-v05113-matches.png" width="49%" alt="Native v0.5.113 ranked identity choices in the review grid" /></a><br />
-  <sub>Actual Playnite runtime captures: direct scan selection and inline identity recommendations.</sub>
-</p>
-
-**What I've learned:** the hard part isn't just finding a match or writing the code. It's deciding when the evidence is sufficient, keeping uncertain decisions visible, making bulk actions understandable, and testing that the real application behaves as intended. I direct the requirements, iterate on the UI, review AI-generated changes, and test the results against my own library. The current development checkpoint passed the Windows build, offline C# tests and 52 source regression scripts; a selected-scope automatic import was also checked in Playnite.
-
-The latest build is **still in private development**. Live batch approval, cancellation, undo and interrupted-write recovery remain acceptance work. The public beta is an earlier version.
-
-<p align="center"><a href="https://github.com/HyunCafe/SmartMetadataMatcher-Public#development-showcase"><strong>Explore the project and development showcase</strong></a> &nbsp; &middot; &nbsp; <a href="https://github.com/HyunCafe/SmartMetadataMatcher-Public/releases/tag/v0.5.17-beta.1">Earlier public beta</a></p>
-
-<h3 align="center">More projects</h3>
-
 <table>
   <tr>
     <td width="50%" valign="top">
       <strong><img src="assests/icon-spark.svg" width="23" height="23" alt="" /> <a href="https://github.com/HyunCafe/SmartMetadataMatcher-Public">Smart Metadata Matcher</a></strong>
-      <p>Evidence-based game identification and library enrichment, with a newer multi-game review workflow in private development.</p>
-      <sub>Playnite &middot; Earlier public beta &middot; Active development</sub>
+      <p>A Playnite extension for reviewing tricky game matches and filling in missing artwork and metadata without mixing up platforms or editions.</p>
+      <sub>Playnite &middot; Public beta &middot; AI-assisted</sub>
     </td>
     <td width="50%" valign="top">
       <strong><img src="assests/icon-branch.svg" width="23" height="23" alt="" /> <a href="https://github.com/HyunCafe/Continuity-Studio">Continuity Studio</a></strong>
