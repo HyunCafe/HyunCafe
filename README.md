@@ -41,15 +41,19 @@ my learning journey, and the original artwork lives in assests/.
 
 <p>Hey! I'm Hyun. I started learning to code toward the end of 2022 through <a href="https://www.theodinproject.com/">The Odin Project</a>. I spent much of 2023 working through HTML, CSS, and JavaScript, building projects from scratch, and learning through plenty of trial and error. I learned a lot, had fun with it, and made this profile along the way.</p>
 
-<p>These days, I'm more of a <strong>hobbyist</strong>. I got a bit rusty with the syntax after spending less time writing code from scratch, but a lot of what I learned back then has stuck with me, especially how to think through problems and understand how different parts of a system work together.</p>
+<p>These days, I'm more of a <strong>hobbyist developer</strong>. I stepped away from actively studying programming for a while, so I'm a little rusty with the syntax. A lot of what I learned back then has stuck with me, though, especially when it comes to thinking through problems and understanding how different parts of a system work together.</p>
 
-<p>Lately I've been setting aside more time to study again. I'm brushing up on JavaScript, learning the foundations of AI engineering, and getting into <strong>meta-learning</strong> (learning how to learn).</p>
+<p>Lately, I've been setting aside more time to study again. I'm revisiting my programming fundamentals, brushing up on JavaScript, and exploring the foundations of AI engineering. I've also taken quite an interest in <strong>meta-learning</strong> (learning how to learn), particularly how we develop a deeper understanding of concepts, retain information, and apply what we've learned across different subjects.</p>
 
-<p>I use <strong>AI as a coding partner</strong> now, and it's changed how I approach projects. AI handles most of the actual implementation, and I'm more involved in the planning, problem-solving, and decision-making side of things. I like breaking ideas down into smaller pieces and thinking through how everything fits together. I'm also pretty particular about testing things and making sure I don't break something that was already working.</p>
+<p>I use <strong>AI extensively as a development partner</strong>, and it's changed both how I approach projects and the kinds of things I'm able to build. AI handles most of the coding, while I spend much of my time figuring out what I want to build, how it should work, and how everything fits together. I particularly enjoy working through the logic, structure, and dependencies of a project, exploring different approaches, and figuring out why something isn't working the way I expected.</p>
 
-<p>Since I use a lot of these projects myself, I'm usually finding little things I'd like to change or add as I go. I still enjoy coding and learning, just in a different way than when I first started.</p>
+<p>Most of my recent projects started with something I wanted to improve in my own day-to-day life. Since I actually use a lot of what I build, I'm constantly finding little things I'd like to change, improve, or automate. Some of those little ideas have turned into considerably larger projects than I originally anticipated.</p>
 
-<p>I've also been tinkering with <strong>local LLMs</strong>. I'd like to see how models, tools, and memory might work together in a private setup of my own. It's still early, and there's a lot I'm figuring out.</p>
+<p>I've also become increasingly interested in how we can improve the way we work with AI itself. Lately, I've been experimenting with <strong>agentic coding, context engineering, and reusable AI skills</strong>. I'm trying out different ways to coordinate multiple agents and maintain continuity across development sessions. I'm also looking at how to tell whether changes to instructions and workflows actually improve the results.</p>
+
+<p>I've been exploring <strong>local LLMs</strong> as well, particularly how different models, tools, memory, and information retrieval might work together in a more personal, private AI workspace. It's still early, and there's plenty I'm figuring out along the way.</p>
+
+<p>I still enjoy coding and learning, just in a different way than when I first started.</p>
 
 <ul>
   <li>🐾 I'm always happy to meet people, share ideas, and learn something new.</li>
@@ -65,7 +69,7 @@ my learning journey, and the original artwork lives in assests/.
 <a name="projects"></a>
 <h2 align="center">Things I've been working on</h2>
 
-<p>I use Playnite to keep all my games in one place. A few of these started out as little things I wanted to make easier while I was organizing my library. I've also been working on some tools to help me keep track of my coding projects and pick up where I left off with AI.</p>
+<p>I've been building a few tools to help me keep track of my coding projects and pick up where I left off with AI. I also use Playnite to keep all my games in one place, so you'll find a few extensions I made for it here too.</p>
 
 <p align="center">
   <picture>
@@ -75,6 +79,14 @@ my learning journey, and the original artwork lives in assests/.
 </p>
 
 <table>
+  <tr>
+    <td colspan="2" valign="top">
+      <p><a href="https://github.com/HyunCafe/Development-HQ-Public"><img src="assests/cards/development-hq.webp" width="100%" alt="Open the Development HQ walkthrough" /></a></p>
+      <strong><img src="assests/icon-terminal.svg" width="23" height="23" alt="" /> <a href="https://github.com/HyunCafe/Development-HQ-Public">Development HQ</a></strong>
+      <p>When I change a file that several projects use, Development HQ helps me see what else needs updating and retry just the parts that didn't finish.</p>
+      <sub>Windows · <a href="https://github.com/HyunCafe/Development-HQ-Public">Visual walkthrough</a></sub>
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <p><a href="https://github.com/HyunCafe/SmartMetadataMatcher-Public"><img src="assests/cards/matcher.webp" width="100%" alt="Open Smart Metadata Matcher" /></a></p>
@@ -86,7 +98,7 @@ my learning journey, and the original artwork lives in assests/.
       <p><a href="https://github.com/HyunCafe/Continuity-Studio"><img src="assests/cards/continuity.webp" width="100%" alt="Open Continuity Studio" /></a></p>
       <strong><img src="assests/icon-branch.svg" width="23" height="23" alt="" /> <a href="https://github.com/HyunCafe/Continuity-Studio">Continuity Studio</a></strong>
       <p>A desktop tool for browsing my development folders and choosing which files to bring into a new AI coding session.</p>
-      <sub>Windows · <a href="https://github.com/HyunCafe/Continuity-Studio#three-workflows-in-the-public-preview">Interface demo</a></sub>
+      <sub>Windows · <a href="https://github.com/HyunCafe/Continuity-Studio#try-the-offline-demo">Interface demo</a></sub>
     </td>
   </tr>
   <tr>
@@ -128,7 +140,7 @@ my learning journey, and the original artwork lives in assests/.
 <a name="notes"></a>
 <h2 align="center">A few of my personal projects</h2>
 
-<p>Since I started studying again, I've been tinkering with a little setup I call Night Café. I've kept it and some of my AI projects private, but I put together a few write-ups if you're curious about how they work.</p>
+<p>Night Café is what I call my little study setup. I've kept it and some of my AI projects private, but I put together a few write-ups if you're curious about how they work.</p>
 
 <table>
   <tr>
@@ -180,7 +192,7 @@ my learning journey, and the original artwork lives in assests/.
 
 </div>
 
-<p>I still have quite a few of my earlier projects here from when I was working through The Odin Project. I also put together <a href="https://github.com/HyunCafe/contribute-practice"><strong>Contribute Practice</strong></a> back in 2023 for anyone who wanted to try making their first pull request. You're welcome to give it a try!</p>
+<p>I've kept quite a few of my projects and notes from The Odin Project here. I also put together <a href="https://github.com/HyunCafe/contribute-practice"><strong>Contribute Practice</strong></a> back in 2023 for anyone who wanted to try making their first pull request. You're welcome to give it a try!</p>
 
 <ul>
   <li><strong><a href="https://github.com/HyunCafe/odin-calculator">Calculator</a></strong> — One of my earlier JavaScript projects. I worked on the design, the calculator logic, and getting it to work on mobile.</li>
@@ -191,9 +203,9 @@ my learning journey, and the original artwork lives in assests/.
 
 <h3 align="center">What I'm learning now</h3>
 
-<p>I've been going back over some of the basics in JavaScript, like functions, loops, and how objects work. This time around, I'm also paying more attention to how I study. I've been turning some of my notes into questions so I can come back to them later and see how much I remember.</p>
+<p>I've been going back over some of the basics in JavaScript, like functions, loops, and how objects work. This time around, I've been turning some of my notes into questions so I can come back to them later and see how much I remember.</p>
 
-<p>On the AI side, I'm interested in how a model uses the context it's given, how it works with tools, and how to tell whether something I've changed is actually helping. Some of that overlaps with what I've been experimenting with in my <a href="case-studies/personal-ai-lab/README.md">Personal AI Lab</a>.</p>
+<p>I wrote about one of my experiments with information retrieval in my <a href="case-studies/personal-ai-lab/README.md">Personal AI Lab</a>.</p>
 
 <details>
   <summary>🌙 My earlier profile banner</summary>
