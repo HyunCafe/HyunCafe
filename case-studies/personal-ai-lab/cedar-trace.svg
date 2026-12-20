@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="474" viewBox="0 0 640 474" role="img" aria-labelledby="title description">
+  <title id="title">Cedar decision history — one of four records retrieved</title>
+  <desc id="description">The stemmed search found the decision to try Cedar, ranked first. The other three required steps in the fictional timeline fell outside the five returned passages.</desc>
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#141e38"/><stop offset="1" stop-color="#0a1122"/>
+    </linearGradient>
+    <linearGradient id="selection">
+      <stop stop-color="#113946"/><stop offset="1" stop-color="#112738"/>
+    </linearGradient>
+    <pattern id="dots" width="15" height="15" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#6178ac" opacity=".3"/>
+    </pattern>
+  </defs>
+  <rect width="640" height="474" rx="18" fill="url(#paper)"/>
+  <path fill="url(#dots)" d="M370 0h250v106H370z"/>
+  <g font-family="Arial,Helvetica,sans-serif" fill="#f4f7ff">
+    <g transform="translate(27 22)" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.7">
+      <path stroke="#acb9ff" d="M1 8 16 1l15 7-15 7zM1 15l15 7 15-7"/>
+      <path stroke="#65ead2" d="M1 22l15 7 15-7"/>
+    </g>
+    <text x="71" y="43" font-size="15" font-weight="700" fill="#c1caff" letter-spacing="2.2">PERSONAL AI LAB</text>
+    <text x="26" y="86" font-size="32" font-weight="700" letter-spacing="-.8">Tracing the Cedar decision</text>
+    <g transform="translate(497 18)">
+      <text x="54" y="43" font-size="37" font-weight="700" text-anchor="middle" fill="#73f2d8">1 of 4</text>
+      <text x="54" y="67" font-size="19" font-weight="600" text-anchor="middle" fill="#d7dff7">found</text>
+    </g>
+    <path d="M26 110H614 M26 188H614 M26 415H614" stroke="#35425f"/>
+    <rect x="14" y="262" width="612" height="76" rx="11" fill="url(#selection)" stroke="#32867f"/>
+    <path d="M117 147V378" stroke="#8394c1" stroke-width="2" stroke-dasharray="4 5"/>
+    <g stroke="#acb9dc" stroke-width="2" fill="#10192e">
+      <circle cx="117" cy="149" r="7"/><circle cx="117" cy="225" r="7"/><circle cx="117" cy="377" r="7"/>
+    </g>
+    <circle cx="117" cy="300" r="14" fill="#63ecd0"/>
+    <path d="m110 300 5 5 9-11" fill="none" stroke="#092433" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <g font-size="19" font-weight="700" letter-spacing=".5" fill="#c4cfeb">
+      <text x="27" y="155">JAN 05</text><text x="27" y="231">JAN 12</text>
+      <text x="27" y="306" fill="#7fffe1">JAN 20</text><text x="27" y="383">FEB 03</text>
+    </g>
+    <g font-size="24" font-weight="700">
+      <text x="144" y="144">Mira considers Amber</text>
+      <text x="144" y="220">Assistant suggests Birch</text>
+      <text x="144" y="295" fill="#8affdf">Mira picks Cedar to test</text>
+      <text x="144" y="372">Mira revisits Amber</text>
+    </g>
+    <g font-size="20" fill="#ccd5eb">
+      <text x="144" y="168">Her first candidate.</text>
+      <text x="144" y="244">A comparison option.</text>
+      <text x="144" y="319" fill="#dafbf4">No permanent choice yet.</text>
+      <text x="144" y="396">She’s recalling her first idea.</text>
+    </g>
+    <g text-anchor="end" font-weight="700" font-size="18" letter-spacing="1" fill="#ffc48e">
+      <text x="610" y="155">MISSED</text><text x="610" y="231">MISSED</text>
+      <text x="610" y="306" fill="#7fffe1">RANK 1</text><text x="610" y="383">MISSED</text>
+    </g>
+    <text x="27" y="451" font-size="19" fill="#c5d0ee">Fictional timeline</text>
+    <text x="611" y="451" text-anchor="end" font-size="19" fill="#c5d0ee">Word stems  ·  Top five results</text>
+  </g>
+</svg>

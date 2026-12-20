@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="524" height="54" viewBox="0 0 524 54" role="img" aria-labelledby="welcome">
+<title id="welcome">Hey, I’m Hyun! Welcome to my café.</title>
+<style>
+@media (prefers-reduced-motion: no-preference) {
+  #line {animation:typing 2.1s steps(33,end) both}
+  #cursor {animation:travel 2.1s steps(33,end) both, blink .65s step-end 6}
+}
+@keyframes typing {from{width:0} to{width:429px}}
+@keyframes travel {from{transform:translateX(-429px)} to{transform:translateX(0)}}
+@keyframes blink {50%{opacity:.05}}
+</style>
+<defs>
+  <clipPath id="mask"><rect id="line" x="48" y="4" width="429" height="45"/></clipPath>
+</defs>
+<rect x="1" y="1" width="522" height="52" rx="9" fill="#0b1120" stroke="#315b91" stroke-width="1.5"/>
+<g font-family="Consolas,Menlo,monospace" font-size="21" font-weight="bold">
+  <text x="19" y="34" fill="#86e3da">&gt;</text>
+  <text x="48" y="34" fill="#a5ceff" clip-path="url(#mask)" textLength="429" lengthAdjust="spacingAndGlyphs">Hey, I’m Hyun! <tspan fill="#c5b6ff">Welcome to my café.</tspan></text>
+</g>
+<rect id="cursor" x="482" y="16" width="11" height="22" fill="#70defa"/>
+</svg>
